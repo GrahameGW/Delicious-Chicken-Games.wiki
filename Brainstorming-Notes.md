@@ -22,3 +22,7 @@
 * Games with player communities
     * Co-op games where you succeed together
 * Story focus on a community
+* Homestead where new community members give you bonuses
+    * Zombie game
+    * Tower defense
+    * Boat or something
