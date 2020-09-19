@@ -1,3 +1,10 @@
+# Themes tied to Community
+* Small town/small community
+* Tension of family vs community vs state/nation
+* "Chill, happy" --> Communities are places of love, warmth, acceptance, caring _(I'm guessing at an interpretation here, but this came up a lot)_
+* Teamwork, working together as groups, leveraging each other's skill sets to be greater than the sum of the whole
+
+# Game Ideas
 ## Radio Broadcasting Game - Content management
 ### Key Ideas
 * Broadcasting content that affects community response
