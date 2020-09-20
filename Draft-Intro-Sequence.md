@@ -18,7 +18,7 @@ INTRO - DUSK
                                    PLAYER
                          This was once a happy place.
 
-               The Player passes ALICE'S PLACE, a bar/diner on the corner.
+               The Player passes ANNIE'S PLACE, a bar/diner on the corner.
                The regulars barely give them a glance. The proprietor is
                fiddling with the RADIO, but only gets STATIC.
 
