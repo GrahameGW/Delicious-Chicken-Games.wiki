@@ -1,4 +1,4 @@
-FINAL BROADCAST - RADIO STATION - MORNING
+               FINAL BROADCAST - RADIO STATION - MORNING
 
                The sun rises over the valley. Fall has set in; the town is a
                riot of color. Geese fly across the sky in a 'V'.
