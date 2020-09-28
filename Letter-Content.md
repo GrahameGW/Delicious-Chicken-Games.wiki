@@ -54,3 +54,27 @@ Khalid,
 Guess what? We are finally in the black. While we've got a ways to go yet, it's a load off my shoulders to see more money coming in the door than going out. Soon we'll be able to start buying the supplies we need for the festival. Keep doing what you're doing, but just be careful that you don't pursue money at the expense of our real goal: bringing everyone back together.
 
 Annie
+
+# Events
+Letters sent due to events in the game
+
+## Shortage causes ad to not be aired
+Dear Mr. Khalid,
+
+It has come to our attention that you failed to air the advertisement of our client, CLIENT, during the contractually-assigned window. Global Communications, Inc. views this as a breach of contract and will be taking the following actions in response to your flagrant disregard for the rule of law and good business practice:
+1) Ceasing to do business with you, including but not limited to permitting you to air the advertisements of our esteemed clients
+2) Filing suit for $503,014,023 in damages in any and all Courts that may claim jurisdiction if recompense of $92,432,943 is not made on or before the 30th of this month.
+Please remit all payments via wire transfer or cashier's check as soon as possible. We look forward to your compliance in this matter.
+
+Sincerely,
+Gerald R. Peyton Cabot III, Esq.,
+General Counsel, Global Communications, Inc.
+
+## Ads are available again
+Mr. Khalid,
+
+When Miss Annie told me of your situation with the ad-man, I got on the horn right away with an old friend of mine who is now in the legal profession. I won't bore you with all the details, but you don't need to worry about being sued anymore. You can even keep running ads (if you must), though I don't think you'll be able to run it for the company who paid for ads that never went on the air.
+
+Keep at it; I think this project of yours and Miss Annie's is a wonderful idea.
+Best,
+Miss Ruth Parker
