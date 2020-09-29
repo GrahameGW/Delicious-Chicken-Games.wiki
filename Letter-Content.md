@@ -59,7 +59,7 @@ Annie
 Letters sent due to events in the game
 
 ## Shortage causes ad to not be aired
-Dear Mr. Khalid,
+Dear Mr. Al-Mansouri,
 
 It has come to our attention that you failed to air the advertisement of our client, CLIENT, during the contractually-assigned window. Global Communications, Inc. views this as a breach of contract and will be taking the following actions in response to your flagrant disregard for the rule of law and good business practice:
 1) Ceasing to do business with you, including but not limited to permitting you to air the advertisements of our esteemed clients
