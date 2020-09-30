@@ -12,3 +12,10 @@
 * **Morning:** Dialog_AnnieSuggestsAds
 * **Broadcast:** General (play ad)
 * **Evening:** Dialog_LuisConfrontationIntro
+
+...
+
+### Day N
+* **Morning:** 
+* **Broadcast:** Interview_DayOfFestival
+* **Evening:** Dialog_AnnieDayOfFestival
