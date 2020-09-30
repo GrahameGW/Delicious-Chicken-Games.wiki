@@ -1,17 +1,17 @@
 ### Day 0
 * **Morning:** Khalid can select music
-* **Broadcast:** Cutscene of music playing (to do)
-* **Evening:** Dialog_FirstAnnieMeeting
+* **Broadcast:** Cutscene of music playing? (to do)
+* **Evening:** Dialog_FirstAnnieMeeting (done)
 
 ### Day 1
-* **Morning:** Dialog_AnnieArrivesForBroadcast
+* **Morning:** Dialog_AnnieArrivesForBroadcast (Grahame to do)
 * **Broadcast:** Interview_AnniePitchFestival
-* **Evening:** None/Dialog_AnnieIsHopeful
+* **Evening:** None/Dialog_AnnieIsHopeful (Grahame to do)
 
 ### Day 2
-* **Morning:** Dialog_AnnieSuggestsAds
+* **Morning:** Dialog_AnnieSuggestsAds (done)
 * **Broadcast:** General (play ad)
-* **Evening:** Dialog_LuisConfrontationIntro
+* **Evening:** Dialog_LuisConfrontationIntro (to convert to yarn)
 
 ...
 
