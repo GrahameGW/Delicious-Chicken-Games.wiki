@@ -4,9 +4,9 @@
 * **Evening:** Dialog_FirstAnnieMeeting
 
 ### Day 1
-* Morning: Dialog_AnnieArrivesForBroadcast
-* Broadcast: Interview_AnniePitchFestival
-* Evening: None/Dialog_AnnieIsHopeful
+* **Morning:** Dialog_AnnieArrivesForBroadcast
+* **Broadcast:** Interview_AnniePitchFestival
+* **Evening:** None/Dialog_AnnieIsHopeful
 
 ### Day 2
 * **Morning:** Dialog_AnnieSuggestsAds
