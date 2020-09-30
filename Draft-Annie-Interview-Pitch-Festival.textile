@@ -1,8 +1,3 @@
-title: Start
-tags: 
-colorID: 0
-position: -778,-926
----
 << SetSpeaker Khalid>> 
 Khalid: Hello out there! That's right, your friendly local radio station is back on the air! 
 Khalid: Coming to you live from WGDEX, it's Radio Town, the show for folks just living life in the valley.
