@@ -18,7 +18,7 @@
 * **Unlocks:** Visit locations
 
 ### Day 3
-* **Letters:** First Letter about missing food (Carla)
+* **Letters:** 
 * **Morning:**
 * **Broadcast:**
 * **Evening:**
