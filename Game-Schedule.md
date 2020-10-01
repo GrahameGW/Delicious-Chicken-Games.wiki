@@ -1,11 +1,11 @@
 ### Day 0
 * **Morning:** Khalid can select music
 * **Broadcast:** Cutscene of music playing? (to do)
-* **Evening:** Dialog_FirstAnnieMeeting (done)
+* **Evening:** Dialog_FirstAnnieMeeting
 * **Unlocks:** Interviews
 
 ### Day 1
-* **Morning:** Dialog_AnnieArrivesForBroadcast (Grahame to do)
+* **Morning:** Dialog_AnnieArrivesForBroadcast 
 * **Broadcast:** Interview_AnniePitchFestival
 * **Evening:** None/Dialog_AnnieIsHopeful (Grahame to do)
 * **Unlocks:** Ads
