@@ -7,14 +7,14 @@
 ### Day 1
 * **Morning:** Dialog_AnnieArrivesForBroadcast 
 * **Broadcast:** Interview_AnniePitchFestival
-* **Evening:** None/Dialog_AnnieIsHopeful (Grahame to do)
+* **Evening:** None/Dialog_AnnieIsHopeful 
 * **Unlocks:** Ads
 
 ### Day 2
 * **Letters:** Lera's invite
-* **Morning:** Dialog_AnnieSuggestsAds (done)
+* **Morning:** Dialog_AnnieSuggestsAds
 * **Broadcast:** General (play ad)
-* **Evening:** Dialog_LuisConfrontationIntro (to convert to yarn)
+* **Evening:** Dialog_LuisConfrontationIntro 
 * **Unlocks:** Visit locations
 
 ### Day 3
