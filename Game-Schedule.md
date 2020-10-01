@@ -13,6 +13,30 @@
 * **Broadcast:** General (play ad)
 * **Evening:** Dialog_LuisConfrontationIntro (to convert to yarn)
 
+### Day 3
+* **Morning:**
+* **Broadcast:**
+* **Evening:**
+
+### Day 4
+* **Morning:**
+* **Broadcast:**
+* **Evening:**
+
+### Day 5
+* **Morning:**
+* **Broadcast:**
+* **Evening:**
+
+### Day 6
+* **Morning:**
+* **Broadcast:**
+* **Evening:**
+
+### Day 7
+* **Morning:**
+* **Broadcast:**
+* **Evening:**
 ...
 
 ### Day N
