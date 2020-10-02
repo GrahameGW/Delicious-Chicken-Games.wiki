@@ -11,3 +11,6 @@ Where
 * `dialogueRunner` is the instance of `DialogueRunner` in the DialogueUI
 * `yarnDialogue` is the `YarnProgram` you wish to run
 * `startNode` is a `string` that is the title of the starting node within the Yarn file.
+
+
+There are three varaibles currently: `$money`, `$communityReached`, and `$communityApproval`, that can be used by Yarn. These can be referenced and set by Yarn. Refer to the Yarn docs [here](https://yarnspinner.dev/docs/writing/expressions-and-variables/) for how to use expressions and variables in Yarn.
