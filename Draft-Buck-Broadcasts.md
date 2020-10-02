@@ -55,3 +55,35 @@ Khalid: Buck, wait…
 Buck: radio silence
 
 Khalid: Well listeners, I’m sorry you had to hear that. Maybe this should be a lesson that we should be more open and not so quick to judge. Anyway, the show must go on.
+
+## Buck at Annie’s Bar (If you play his song)
+
+Khalid: *watches Buck’s Band play*
+
+Buck: That’s our set, thank you for being a great audience.
+
+Khalid: That was some great playing
+
+Buck: Thanks to you, that spot on your Radio Show got us this gig.
+
+Khalid: Option 1) It was nothing Option 2) You’re welcome
+
+If Option 1)
+{Khalid: Just trying to do what I can for the town and the people living here.
+
+Buck: Well, you are doing an amazing job my friend}
+
+If Option 2)
+{Khalid: I’m so happy to see that my radio broadcast has helped so much.
+
+Buck: Okay, okay, no need to get full of yourself. We still had to work hard to get here, but yes, we are grateful for the leg up.}
+
+Buck: Better yet, we’ve been asked to play at the festival. Things are looking up for the Flapjackets.
+
+Khalid: That’s marvelous, you all will be a great addition to the festival.
+
+Buck: You know it!
+
+Buck: Oh, and that jacket looks mighty snazzy on you.
+
+Khalid: *blushes* thanks
