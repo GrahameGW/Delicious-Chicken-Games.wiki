@@ -1,6 +1,19 @@
 **Instructions:** List the feature improvements/fixes/new development/other things you'd like to see as part of a polished game in your section.
 # Devin
-
+## Music Improvements
+* Cross-fade tracks as they begin and end
+* Luis should have his own theme
+* In general I'll do some touching up of a few of the tracks (especially the main theme which I'm still not satisfied with)
+## Gameplay Improvements
+* More feedback when pressing buttons on computer, something animated plus a mouse clicking sound effect.
+* Option to save? So players can more easily experiment with different branches.
+* More reason to have character movement (e.g. be able to move through town to Diner, possibly Bar).
+* More environmental animation overlays (wind blowing, lights on electronics blinking, light emanating from diner).
+* Animated actions (e.g. *knock knock* has an animation expressing the sound of someone knocking a door from the other side, along with sound).
+* Be able to preview music (keeping in mind cross-fades, and not restarting the current area music)
+* Maybe move the interview topics and advertisers to a sticky note taped to the computer so they are crossed out as you have already done them?
+It would make more sense than having them in a digital playlist like the music is.
+* Background of computer could be of a digital audio workstation so it looks a bit more "studio".
 # Nasr
 
 # Kyle
